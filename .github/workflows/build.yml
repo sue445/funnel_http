@@ -37,7 +37,7 @@ jobs:
           bundler-cache: true
           cache-version: v1-${{ matrix.ruby }}-${{ matrix.go }}
 
-      - uses: actions/setup-go@v7.0.0
+      - uses: actions/setup-go@v7.1.0
         with:
           go-version: ${{ matrix.go }}
           cache-dependency-path: "ext/**/*.sum"
@@ -134,7 +134,7 @@ jobs:
     steps:
       - uses: actions/checkout@v7.0.1
 
-      - uses: actions/setup-go@v7.0.0
+      - uses: actions/setup-go@v7.1.0
         with:
           go-version-file: ext/funnel_http/go.mod
 
@@ -175,7 +175,7 @@ jobs:
     steps:
       - uses: actions/checkout@v7.0.1
 
-      - uses: actions/setup-go@v7.0.0
+      - uses: actions/setup-go@v7.1.0
         with:
           go-version-file: ext/funnel_http/go.mod
           cache: true
