@@ -5,14 +5,22 @@ gems:
   version: 0.3.0
   source:
     type: rubygems
+- name: delegate
+  version: '0'
+  source:
+    type: stdlib
 - name: diff-lcs
   version: '1.5'
   source:
     type: git
     name: ruby/gem_rbs_collection
-    revision: 66dcfa5e7edc577908f9c8fcd76f705f93fbd7cb
+    revision: 4f0b7f0eeb14f833cad145d8b22444ec5cb7be4d
     remote: https://github.com/ruby/gem_rbs_collection.git
     repo_dir: gems
+- name: erb
+  version: '0'
+  source:
+    type: stdlib
 - name: fileutils
   version: '0'
   source:
@@ -26,13 +34,29 @@ gems:
   source:
     type: git
     name: ruby/gem_rbs_collection
-    revision: 66dcfa5e7edc577908f9c8fcd76f705f93fbd7cb
+    revision: 4f0b7f0eeb14f833cad145d8b22444ec5cb7be4d
     remote: https://github.com/ruby/gem_rbs_collection.git
     repo_dir: gems
 - name: monitor
   version: '0'
   source:
     type: stdlib
+- name: mustermann
+  version: '4.0'
+  source:
+    type: git
+    name: ruby/gem_rbs_collection
+    revision: 4f0b7f0eeb14f833cad145d8b22444ec5cb7be4d
+    remote: https://github.com/ruby/gem_rbs_collection.git
+    repo_dir: gems
+- name: nio4r
+  version: '2.7'
+  source:
+    type: git
+    name: ruby/gem_rbs_collection
+    revision: 4f0b7f0eeb14f833cad145d8b22444ec5cb7be4d
+    remote: https://github.com/ruby/gem_rbs_collection.git
+    repo_dir: gems
 - name: pp
   version: '0'
   source:
@@ -45,12 +69,28 @@ gems:
   version: 2.1.0
   source:
     type: rubygems
+- name: puma
+  version: '8.1'
+  source:
+    type: git
+    name: ruby/gem_rbs_collection
+    revision: 4f0b7f0eeb14f833cad145d8b22444ec5cb7be4d
+    remote: https://github.com/ruby/gem_rbs_collection.git
+    repo_dir: gems
 - name: rack
   version: '3.2'
   source:
     type: git
     name: ruby/gem_rbs_collection
-    revision: 66dcfa5e7edc577908f9c8fcd76f705f93fbd7cb
+    revision: 4f0b7f0eeb14f833cad145d8b22444ec5cb7be4d
+    remote: https://github.com/ruby/gem_rbs_collection.git
+    repo_dir: gems
+- name: rack-protection
+  version: '4.2'
+  source:
+    type: git
+    name: ruby/gem_rbs_collection
+    revision: 4f0b7f0eeb14f833cad145d8b22444ec5cb7be4d
     remote: https://github.com/ruby/gem_rbs_collection.git
     repo_dir: gems
 - name: rack-session
@@ -58,15 +98,15 @@ gems:
   source:
     type: git
     name: ruby/gem_rbs_collection
-    revision: 66dcfa5e7edc577908f9c8fcd76f705f93fbd7cb
+    revision: 4f0b7f0eeb14f833cad145d8b22444ec5cb7be4d
     remote: https://github.com/ruby/gem_rbs_collection.git
     repo_dir: gems
 - name: rake
-  version: '13.0'
+  version: '13.4'
   source:
     type: git
     name: ruby/gem_rbs_collection
-    revision: 66dcfa5e7edc577908f9c8fcd76f705f93fbd7cb
+    revision: 4f0b7f0eeb14f833cad145d8b22444ec5cb7be4d
     remote: https://github.com/ruby/gem_rbs_collection.git
     repo_dir: gems
 - name: rdoc
@@ -78,7 +118,7 @@ gems:
   source:
     type: git
     name: ruby/gem_rbs_collection
-    revision: 66dcfa5e7edc577908f9c8fcd76f705f93fbd7cb
+    revision: 4f0b7f0eeb14f833cad145d8b22444ec5cb7be4d
     remote: https://github.com/ruby/gem_rbs_collection.git
     repo_dir: gems
 - name: sinatra
@@ -86,9 +126,33 @@ gems:
   source:
     type: git
     name: ruby/gem_rbs_collection
-    revision: 66dcfa5e7edc577908f9c8fcd76f705f93fbd7cb
+    revision: 4f0b7f0eeb14f833cad145d8b22444ec5cb7be4d
     remote: https://github.com/ruby/gem_rbs_collection.git
     repo_dir: gems
+- name: singleton
+  version: '0'
+  source:
+    type: stdlib
+- name: socket
+  version: '0'
+  source:
+    type: stdlib
+- name: tempfile
+  version: '0'
+  source:
+    type: stdlib
+- name: tilt
+  version: '2.9'
+  source:
+    type: git
+    name: ruby/gem_rbs_collection
+    revision: 4f0b7f0eeb14f833cad145d8b22444ec5cb7be4d
+    remote: https://github.com/ruby/gem_rbs_collection.git
+    repo_dir: gems
+- name: tmpdir
+  version: '0'
+  source:
+    type: stdlib
 - name: uri
   version: '0'
   source:
