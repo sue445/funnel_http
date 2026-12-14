@@ -1,5 +1,12 @@
 ## [Unreleased]
-[full changelog](http://github.com/sue445/funnel_http/compare/v0.5.18...main)
+[full changelog](http://github.com/sue445/funnel_http/compare/v0.5.19...main)
+
+## [0.5.19](https://github.com/sue445/funnel_http/releases/tag/v0.5.19) - 2026-12-14
+[full changelog](http://github.com/sue445/funnel_http/compare/v0.5.18...v0.5.19)
+
+* [CVE-2026-97047] Requires Go 1.26.12
+  * https://github.com/sue445/funnel_http/pull/238
+* Update Go dependencies
 
 ## [0.5.18](https://github.com/sue445/funnel_http/releases/tag/v0.5.18) - 2026-11-13
 [full changelog](http://github.com/sue445/funnel_http/compare/v0.5.17...v0.5.18)
