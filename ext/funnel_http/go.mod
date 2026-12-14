@@ -1,6 +1,6 @@
 module github.com/sue445/funnel_http
 
-go 1.26.11
+go 1.26.12
 
 require (
 	github.com/cockroachdb/errors v1.14.0
