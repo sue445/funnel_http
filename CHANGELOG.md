@@ -1,5 +1,12 @@
 ## [Unreleased]
-[full changelog](http://github.com/sue445/funnel_http/compare/v0.5.19...main)
+[full changelog](http://github.com/sue445/funnel_http/compare/v0.6.0...main)
+
+## [0.6.0](https://github.com/sue445/funnel_http/releases/tag/v0.6.0) - 2026-12-26
+[full changelog](http://github.com/sue445/funnel_http/compare/v0.5.19...v0.6.0)
+
+* Support Ruby 4.1
+  * https://github.com/sue445/funnel_http/pull/241
+* Update Go dependencies
 
 ## [0.5.19](https://github.com/sue445/funnel_http/releases/tag/v0.5.19) - 2026-12-14
 [full changelog](http://github.com/sue445/funnel_http/compare/v0.5.18...v0.5.19)
