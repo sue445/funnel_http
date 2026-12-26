@@ -20,7 +20,7 @@ func rb_funnel_http_run_requests(self C.VALUE, rbAry C.VALUE) C.VALUE {
 	requests := make([]Request, 0, rbAryLength)
 
 	for i := 0; i < rbAryLength; i++ {
-		rbHash := ruby.RbAryEntry(ruby.VALUE(rbAry), ruby.Long(i))
+		rbHash := ruby.RbAryEntry(ruby.VALUE(rbAry), arrayIndex(i))
 
 		req := Request{
 			Method: getRbHashValueAsString(rbHash, "method"),
@@ -148,12 +148,12 @@ func getRbHashValueAsMap(rbHash ruby.VALUE, key string) map[string][]string {
 	var ret = map[string][]string{}
 
 	for i := 0; i < int(ruby.RARRAY_LEN(rbKeys)); i++ {
-		rbKey := ruby.RbAryEntry(rbKeys, ruby.Long(i))
+		rbKey := ruby.RbAryEntry(rbKeys, arrayIndex(i))
 		rbAryValue := ruby.RbHashAref(rbHashValue, rbKey)
 
 		var values []string
 		for j := 0; j < int(ruby.RARRAY_LEN(rbAryValue)); j++ {
-			str := ruby.Value2String(ruby.RbAryEntry(rbAryValue, ruby.Long(j)))
+			str := ruby.Value2String(ruby.RbAryEntry(rbAryValue, arrayIndex(j)))
 			values = append(values, str)
 		}
 
